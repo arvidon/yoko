@@ -38,6 +38,7 @@ const statsData = [
     icon: UsersIcon,
     value: "10k+",
     label: "Active Creators",
+    hasBorder: true
   },
   {
     icon: EyeIcon,
